@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth overflow-x-hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>平面作品 · 王欣然</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["system-ui", "Segoe UI", "PingFang SC", "Microsoft YaHei", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .swiper-design {
+        --swiper-theme-color: #fcd34d;
+        --swiper-navigation-size: 22px;
+        --swiper-pagination-bullet-inactive-color: #64748b;
+        --swiper-pagination-bullet-inactive-opacity: 0.6;
+      }
+      .swiper-design .swiper-button-prev,
+      .swiper-design .swiper-button-next {
+        color: #f1f5f9;
+        background: rgba(15, 23, 42, 0.55);
+        width: 2.75rem;
+        height: 2.75rem;
+        border-radius: 9999px;
+        backdrop-filter: blur(6px);
+        border: 1px solid rgba(148, 163, 184, 0.25);
+      }
+      .swiper-design .swiper-button-prev:after,
+      .swiper-design .swiper-button-next:after {
+        font-size: 1rem;
+        font-weight: 700;
+      }
+      .swiper-design .swiper-button-disabled {
+        opacity: 0.35;
+      }
+      .swiper-design .swiper-pagination-bullet {
+        background: #94a3b8;
+      }
+      .swiper-design .swiper-pagination-bullet-active {
+        background: #fcd34d;
+      }
+      .swiper-design .swiper-slide {
+        height: 100%;
+        box-sizing: border-box;
+      }
+      @media (max-width: 640px) {
+        .swiper-design .swiper-button-prev,
+        .swiper-design .swiper-button-next {
+          width: 2.25rem;
+          height: 2.25rem;
+        }
+        .swiper-design .swiper-button-prev:after,
+        .swiper-design .swiper-button-next:after {
+          font-size: 0.875rem;
+        }
+      }
+    </style>
+  </head>
+  <body class="min-h-screen overflow-x-hidden bg-slate-950 text-slate-100 antialiased">
+    <header class="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/90 backdrop-blur-md">
+      <nav
+        class="relative mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-3 py-3 sm:px-5 md:px-6"
+        aria-label="专题导航"
+      >
+        <a href="index.html" class="min-w-0 max-w-[calc(100%-3rem)] truncate text-base font-semibold text-white sm:max-w-none md:text-lg">王欣然 · 作品集</a>
+        <button
+          type="button"
+          class="sub-nav-toggle inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-slate-200 hover:bg-slate-800 md:hidden"
+          aria-expanded="false"
+          aria-controls="sub-nav-menu"
+        >
+          <span class="sr-only">打开或关闭菜单</span>
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+        <ul
+          id="sub-nav-menu"
+          class="hidden w-full flex-col gap-0.5 border-t border-slate-800 bg-slate-950/98 px-3 py-3 text-sm max-md:absolute max-md:left-0 max-md:right-0 max-md:top-full max-md:z-40 max-md:border-b max-md:shadow-lg md:static md:mt-0 md:flex md:w-auto md:flex-row md:flex-wrap md:items-center md:gap-2 md:border-0 md:bg-transparent md:px-0 md:py-0 md:shadow-none md:text-sm"
+        >
+          <li>
+            <a href="index.html#works" class="block rounded-lg px-3 py-2.5 text-amber-300 transition hover:bg-slate-800 md:inline-block md:py-2">← 返回目录</a>
+          </li>
+          <li>
+            <a href="video-works.html" class="block rounded-lg px-3 py-2.5 text-slate-300 transition hover:bg-slate-800 md:inline-block md:py-2">视频作品</a>
+          </li>
+          <li>
+            <a href="writing.html" class="block rounded-lg px-3 py-2.5 text-slate-300 transition hover:bg-slate-800 md:inline-block md:py-2">文字作品</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="min-w-0 px-3 pb-10 pt-6 sm:px-5 sm:pb-14 sm:pt-8 md:px-6">
+      <div class="mx-auto max-w-6xl">
+        <p class="mb-1 text-xs font-medium uppercase tracking-wide text-amber-400 sm:text-sm">Graphic Design</p>
+        <h1 class="mb-2 text-xl font-bold tracking-tight text-white sm:text-2xl md:text-4xl">平面作品</h1>
+        <p class="mb-6 max-w-2xl text-sm leading-relaxed text-slate-400 sm:mb-8 sm:text-base">
+          横向滑动或使用两侧箭头切换，每页对应一页 PPT 画面。
+        </p>
+
+        <div
+          class="swiper swiper-design relative max-w-full overflow-hidden rounded-2xl border border-slate-800 bg-slate-900 shadow-2xl ring-1 ring-white/5"
+          style="height: min(78dvh, 720px); min-height: 260px"
+        >
+          <div class="swiper-wrapper">
+            <div class="swiper-slide flex items-center justify-center bg-slate-950 p-2 sm:p-4">
+              <img
+                src="images/design-cimages/design (1).jpg"
+                alt="平面作品 PPT 第 1 页"
+                class="max-h-full max-w-full object-contain"
+                width="1920"
+                height="1080"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
+            <div class="swiper-slide flex items-center justify-center bg-slate-950 p-2 sm:p-4">
+              <img
+                src="images/design-cimages/design (2).jpg"
+                alt="平面作品 PPT 第 2 页"
+                class="max-h-full max-w-full object-contain"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="swiper-slide flex items-center justify-center bg-slate-950 p-2 sm:p-4">
+              <img
+                src="images/design-cimages/design (3).jpg"
+                alt="平面作品 PPT 第 3 页"
+                class="max-h-full max-w-full object-contain"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div class="swiper-button-prev" aria-label="上一页"></div>
+          <div class="swiper-button-next" aria-label="下一页"></div>
+          <div class="swiper-pagination !bottom-3 sm:!bottom-4"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="border-t border-slate-800 bg-slate-950 px-3 py-8 text-center text-sm text-slate-500 sm:px-5 md:px-6">
+      <p>© 2026 王欣然 · <a href="index.html" class="text-amber-400 hover:text-amber-300 hover:underline">返回首页</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        new Swiper(".swiper-design", {
+          slidesPerView: 1,
+          spaceBetween: 0,
+          speed: 450,
+          grabCursor: true,
+          keyboard: { enabled: true, onlyInViewport: true },
+          navigation: {
+            nextEl: ".swiper-design .swiper-button-next",
+            prevEl: ".swiper-design .swiper-button-prev",
+          },
+          pagination: {
+            el: ".swiper-design .swiper-pagination",
+            clickable: true,
+            dynamicBullets: true,
+          },
+        });
+      });
+    </script>
+    <script>
+      (function () {
+        var btn = document.querySelector(".sub-nav-toggle");
+        var menu = document.getElementById("sub-nav-menu");
+        if (!btn || !menu) return;
+        btn.addEventListener("click", function () {
+          var opening = menu.classList.contains("hidden");
+          if (opening) {
+            menu.classList.remove("hidden");
+            menu.classList.add("flex", "flex-col");
+            btn.setAttribute("aria-expanded", "true");
+          } else {
+            menu.classList.add("hidden");
+            menu.classList.remove("flex", "flex-col");
+            btn.setAttribute("aria-expanded", "false");
+          }
+        });
+        menu.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            if (window.matchMedia("(max-width: 767px)").matches) {
+              menu.classList.add("hidden");
+              menu.classList.remove("flex", "flex-col");
+              btn.setAttribute("aria-expanded", "false");
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
